@@ -1,6 +1,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { parse } from 'parse5';
+import { localizeSnapshot } from './localize-snapshot.mjs';
 
 const source = new URL('https://nirapod-232959.webflow.io/');
 const local = process.argv[2];
@@ -69,6 +70,7 @@ for (const n of elements) {
 }
 let result=html;
 for(const patch of patches.sort((a,b)=>b.start-a.start)) result=result.slice(0,patch.start)+patch.text+result.slice(patch.end);
+result = localizeSnapshot(result);
 await mkdir('snapshot',{recursive:true});
 await writeFile('snapshot/original.html',html,'utf8');
 await writeFile('snapshot/index.html',result,'utf8');

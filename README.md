@@ -1,30 +1,47 @@
-# Nirapod Care — original-source migration
+﻿# Nirapod Care
 
-This is a fresh Next.js project for **source-first homepage parity**, not a redesign. It is not an official Webflow export. It imports the original published HTML from the user's own site, keeps the original class names, Webflow data attributes, script ordering, inline scripts and external stylesheets, and returns the complete HTML via the Next.js root route. There is no iframe and no React recreation. Original hosted images, fonts, CSS and JS remain referenced; this is not an offline or independent asset export. No changes are made to Webflow.
+Nirapod Care is a caregiver-services homepage migrated from the approved [published Webflow design](https://nirapod-232959.webflow.io/). Next.js serves the saved HTML through its Node.js route handler. The homepage includes service cards, the Why Nirapod image marquee, the app ecosystem, a four-step care journey, app download links, and an FAQ. Responsive styling and animations use the original CSS and JavaScript, including Webflow interactions, GSAP, jQuery, and Lenis. Web Font Loader serves Hanken Grotesk from this project.
 
-## Windows / VS Code
+## Requirements
 
-Extract and open `nirapod-care-source` (the folder containing `package.json`). In the terminal:
+- Node.js 20.9 or newer
+- npm
 
-```powershell
-npm.cmd install
-npm.cmd run import:webflow
-npm.cmd run dev
-```
-
-Open http://localhost:3000. Do not proceed if import fails. The original website is https://nirapod-232959.webflow.io/ . The local site serves a saved snapshot; it does not fetch the homepage for each request.
-
-If the automated download fails, open the published homepage in Chrome, press Ctrl+U (View Page Source), then Ctrl+S and save the raw source as `nirapod-original.html` into the project folder. Alternatively run `curl.exe -L "https://nirapod-232959.webflow.io/" -o nirapod-original.html` in the project folder. Then run:
+## Run locally
 
 ```powershell
-npm.cmd run import:webflow -- nirapod-original.html
-npm.cmd run dev
+npm ci
+npm run dev
 ```
 
-The importer rejects pages that do not appear to contain the published Webflow markup and the care journey. `snapshot/original.html` is the untouched downloaded HTML, `snapshot/index.html` is the served HTML with relative asset and navigation URL adjustments, `snapshot/import-report.json` lists dependencies. Do not copy credentials or authenticated Designer HTML into the project.
+Open http://localhost:3000. On Windows, use `npm.cmd` in place of `npm` if PowerShell blocks npm scripts.
 
-## Compare before refactoring
+## Run the production build
 
-At identical browser zoom and viewport sizes compare navbar, hero entrance, four service cards, image marquee, orbit, care journey (forward and reverse with all phone transitions), app CTA, FAQ and footer. Check mobile/tablet and hard refresh. Open DevTools Network/Console to identify missing assets and domain-bound scripts. Verify real links and form behavior before publishing. Some Webflow runtime functions may depend on the original host; preserve exact source first and address actual failures individually. No claims of exact pixel parity until comparison. Only the homepage is included; other pages and backend integrations need separate migration. Review third-party script behavior and any demo personal data before deployment. For an independent deployment, localize licensed CSS/JS/fonts/images after visual parity and then convert sections to React components one at a time.
+```powershell
+npm ci
+npm run build
+npm run start
+```
 
-Do not replace the previous project without a backup. Do not commit, push or deploy until approved.
+Run the Node.js server from the project root with the build output, `snapshot/index.html`, and `public/` present. The server reads the saved homepage locally at request time. The browser still fetches the stylesheet, runtime bundles, and media identified as remote in [ASSET-MAP.md](ASSET-MAP.md).
+
+## Source and assets
+
+- `snapshot/original.html` preserves the approved published HTML.
+- `snapshot/index.html` is the served HTML. Its localized paths are applied by the importer, with original script positions and animation code preserved.
+- `snapshot/import-report.json` lists the dependencies captured by the source importer. [ASSET-MAP.md](ASSET-MAP.md) includes CSS backgrounds, font subsets, responsive image variants, and conditional runtime services.
+- `public/assets/css/` contains local Lenis and Hanken Grotesk stylesheets.
+- `public/assets/js/` contains local GSAP and its plugins, Lenis, jQuery, Web Font Loader, and accompanying notices.
+- `public/assets/fonts/` contains Hanken Grotesk WOFF2 subsets and their license.
+- `public/assets/logo/`, `hero/`, `services/`, `why-nirapod/`, `ecosystem/`, `care-journey/`, `icons/`, and `backgrounds/` reserve the structure for approved media.
+
+To regenerate the served snapshot from the saved reference, run:
+
+```powershell
+npm run import:webflow -- snapshot/original.html
+```
+
+To refresh the source intentionally, run `npm run import:webflow` (live published homepage) or pass the path to a saved public HTML source. Review any upstream markup, script, or asset URL changes before committing. The importer is designed for the public homepage URL, and other page routes and hosted Webflow services remain outside this migration.
+
+Before moving an external file into the public repository, confirm permission to redistribute the exact asset and review its visible content and metadata for private information. Preserve original pixels and responsive variants. Use an authorized Webflow code export or obtain permission for the exact generated stylesheet and runtime chunks. Verify desktop, tablet, mobile, hard refresh, and the care journey in both directions after replacing resources.
