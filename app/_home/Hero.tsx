@@ -24,7 +24,7 @@ export function Hero() {
     </div>
     </div>
     <div className={"hero-content-bottom"} data-np-source-delay="600">
-    <div className={"review-box"}>
+    <div id="family-stories" className={"review-box"}>
     <AssetImage asset="hero/review-avatar" loading={"eager"} sizes={"(max-width: 560px) 100vw, 560px"} alt={"Image"} className={"review-author-image"} variants={[["hero/review-avatar-500","500w"],["hero/review-avatar","560w"]]} />
     <div className={"review-box-content"}>
     <div className={"review-text-icon"}>

@@ -20,7 +20,7 @@ export function DownloadApp() {
     <p className={"section-description neutral-02-text"} data-np-source-delay="400">{"Manage your family’s care from anywhere with Nirapod. Book trusted support, track services, and stay connected with your loved ones in Bangladesh."}</p>
     </div>
     <div className={"apps-link-wrap"} data-np-source-delay="600">
-    <a href={"https://www.apple.com/app-store/"} className={"app-store w-inline-block"}>
+    <span role="link" aria-disabled="true" className={"app-store w-inline-block"}>
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
         <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35-4.87-5.02-4.15-12.66 1.38-12.94 1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.06ZM12.03 7.29c-.15-2.23 1.66-4.07 3.74-4.25.29 2.57-2.33 4.5-3.74 4.25Z"/>
       </svg>
@@ -28,8 +28,8 @@ export function DownloadApp() {
         <span className="app-button-caption">Download on the</span>
         <strong>App Store</strong>
       </span>
-    </a>
-    <a href={"https://play.google.com/store/games?hl=en"} className={"google-play w-inline-block"}>
+    </span>
+    <span role="link" aria-disabled="true" className={"google-play w-inline-block"}>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true" focusable="false">
         <path d="M4 4.6v14.8a1 1 0 0 0 1.5.86l14-7.4a1 1 0 0 0 0-1.76l-14-7.4A1 1 0 0 0 4 4.6Z"/>
         <path d="m4.5 4.2 11 11m-11 4.6 11-11"/>
@@ -38,7 +38,7 @@ export function DownloadApp() {
         <span className="app-button-caption">Get it on</span>
         <strong>Google Play</strong>
       </span>
-    </a>
+    </span>
     </div>
     </div>
     <div className={"apps-content-left"}>

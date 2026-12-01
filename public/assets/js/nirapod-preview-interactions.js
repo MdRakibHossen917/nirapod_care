@@ -3,11 +3,6 @@
 (function(){function init(){const h=document.querySelector('.main-header-1'),s=document.querySelector('.hero');if(!h||!s)return;function sync(){const a=h.getBoundingClientRect(),b=s.getBoundingClientRect(),offset=b.top-a.top,height=Math.max(a.height,offset+b.height),width=Math.max(a.width,b.width);for(const n of [h,s]){n.style.setProperty('--np-mesh-width',width+'px');n.style.setProperty('--np-mesh-height',height+'px');n.style.setProperty('--np-mesh-offset',n===h?'0px':(-offset)+'px')}}sync();if('ResizeObserver'in window){const ro=new ResizeObserver(sync);ro.observe(h);ro.observe(s)}window.addEventListener('resize',sync,{passive:true});window.addEventListener('load',sync,{once:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
 
 
-// nirapod-menu-selected
-
-(function(){function init(){const links=Array.from(document.querySelectorAll('.main-header-1 .primary-menu .menu-item-link,.nav-sticky .nav-link-item,.main-header-1 .menu-mobile-item-link'));function key(a){try{const u=new URL(a.href,location.href);return u.origin===location.origin&&u.pathname===location.pathname?u.hash:null}catch(e){return null}}function select(hash){links.forEach(a=>a.classList.toggle('np-menu-selected',key(a)===hash))}links.forEach(a=>a.addEventListener('click',function(){const k=key(a);if(k!==null)select(k)}));window.addEventListener('hashchange',()=>select(location.hash));window.addEventListener('popstate',()=>select(location.hash));if(location.hash)select(location.hash)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();
-
-
 // np-care-wheel-v1-js
 
 (function(){
@@ -353,6 +348,68 @@ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)
   }
 })();
 
-if (typeof window.Lenis === 'function' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  new window.Lenis({ autoRaf: true, duration: 1.5, easing: t => 1 - Math.pow(1 - t, 3), syncTouch: false });
-}
+(() => {
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const headerLinks = document.querySelectorAll('.main-header-1 :is(.menu-item-link, .menu-mobile-item-link)');
+  let listeners;
+  let lenis;
+
+  function syncSelection() {
+    const hash = location.hash || '#home';
+    headerLinks.forEach(link => {
+      link.classList.toggle('np-menu-selected', link.hash === hash);
+    });
+  }
+
+  function syncMotion() {
+    if (reducedMotion.matches) {
+      lenis?.destroy();
+      lenis = undefined;
+    } else if (!lenis && typeof window.Lenis === 'function') {
+      lenis = new window.Lenis({ autoRaf: true, duration: 1.5, easing: t => 1 - Math.pow(1 - t, 3), syncTouch: false });
+    }
+  }
+
+  function navigate(event) {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || link.target || link.hasAttribute('download')) return;
+    const target = document.getElementById(link.hash.slice(1));
+    if (!target) return;
+
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    syncSelection();
+
+    // Keep anchor navigation in the same scroll stream as the pinned care journey.
+    if (lenis) {
+      lenis.scrollTo(target, { duration: .65 });
+    } else {
+      target.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+    }
+  }
+
+  function start() {
+    if (listeners) return;
+    listeners = new AbortController();
+    const options = { signal: listeners.signal };
+    document.addEventListener('click', navigate, options);
+    window.addEventListener('hashchange', syncSelection, options);
+    window.addEventListener('popstate', () => {
+      lenis?.reset();
+      syncSelection();
+    }, options);
+    reducedMotion.addEventListener('change', syncMotion, options);
+    syncMotion();
+    syncSelection();
+  }
+
+  start();
+  window.addEventListener('pageshow', start);
+  window.addEventListener('pagehide', () => {
+    listeners?.abort();
+    listeners = undefined;
+    lenis?.destroy();
+    lenis = undefined;
+  });
+})();

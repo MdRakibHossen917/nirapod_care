@@ -239,8 +239,8 @@ button { font: inherit; }
 .apps-link-wrap .app-button-caption { font-size: 10px; }
 .apps-link-wrap strong { font-size: 16px; font-weight: 700; }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .apps-link-wrap :is(.app-store, .google-play) { transition: transform .3s; }
-  .apps-link-wrap :is(.app-store, .google-play):hover { transform: translateY(-10px); }
+  .apps-link-wrap a:is(.app-store, .google-play) { transition: transform .3s; }
+  .apps-link-wrap a:is(.app-store, .google-play):hover { transform: translateY(-10px); }
 }
 .footer-content-wrapper { gap: 44px; }
 .footer-description-social { width: min(100%, 296px); }

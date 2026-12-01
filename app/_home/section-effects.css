@@ -521,13 +521,15 @@ section.hero{overflow:clip!important}
 @media(prefers-reduced-motion:reduce){.hero .hero-content-right .hero-image-middle{animation:none!important;opacity:1!important;translate:none!important}}
 
 
-/* np-three-nav-hover-v1 */
+@media (hover: hover) and (pointer: fine) {
+  .main-header-1 :is(.menu-item-link, .menu-mobile-item-link) { transition: opacity .2s ease; }
+  .main-header-1 :is(.menu-item-link, .menu-mobile-item-link):hover { opacity: .82; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .main-header-1 :is(.menu-item-link, .menu-mobile-item-link) { transition: none; }
+}
 
-/* Match the original Menu Divider Lv1 without changing the link layout. */
-.main-header-1 .menu-item-link:is([href="#Feature"],[href="#care-process"],[href="#FAQs"])::after{content:""!important;display:block!important;position:absolute;left:0;right:0;top:50%;bottom:auto;margin-top:10px;height:1px;width:100%;background:#fff;pointer-events:none;transform:scaleX(0);transform-origin:left center;transition:transform .25s ease}
-@media(hover:hover) and (pointer:fine){.main-header-1 .menu-item-link:is([href="#Feature"],[href="#care-process"],[href="#FAQs"]):hover::after{transform:scaleX(1)}}
-.main-header-1 .menu-item-link:is([href="#Feature"],[href="#care-process"],[href="#FAQs"]):focus-visible::after{transform:scaleX(1)}
-@media(prefers-reduced-motion:reduce){.main-header-1 .menu-item-link:is([href="#Feature"],[href="#care-process"],[href="#FAQs"])::after{transition:none}}
+#family-stories { scroll-margin-block-start: 20px; }
 
 
 /* np-marquee-v3 */
