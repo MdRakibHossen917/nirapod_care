@@ -1,0 +1,505 @@
+{
+  "logo/nirapod-logo": {
+    "src": "/assets/brand/nirapod-logo.jpg",
+    "width": 1280,
+    "height": 953,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac649bfb67b530c6662867f_photo_2026-10-07_19-27-59.jpg",
+    "placeholder": false
+  },
+  "logo/nirapod-logo-500": {
+    "src": "/assets/brand/nirapod-logo-500.jpg",
+    "width": 500,
+    "height": 372,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac649bfb67b530c6662867f_photo_2026-10-07_19-27-59-p-500.jpg",
+    "placeholder": false
+  },
+  "logo/nirapod-logo-800": {
+    "src": "/assets/brand/nirapod-logo-800.jpg",
+    "width": 800,
+    "height": 596,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac649bfb67b530c6662867f_photo_2026-10-07_19-27-59-p-800.jpg",
+    "placeholder": false
+  },
+  "logo/nirapod-logo-1080": {
+    "src": "/assets/brand/nirapod-logo-1080.jpg",
+    "width": 1080,
+    "height": 804,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac649bfb67b530c6662867f_photo_2026-10-07_19-27-59-p-1080.jpg",
+    "placeholder": false
+  },
+  "hero/review-avatar": {
+    "src": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4d7_Mens.png",
+    "width": 560,
+    "height": 200,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4d7_Mens.png"
+  },
+  "hero/review-avatar-500": {
+    "src": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4d7_Mens-p-500.png",
+    "width": 500,
+    "height": 179,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4d7_Mens-p-500.png"
+  },
+  "icons/rating-star": {
+    "src": "/assets/icons/rating-star-original.svg",
+    "width": 96,
+    "height": 20,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4d8_Star%20(3).svg",
+    "placeholder": false
+  },
+  "backgrounds/hero-backdrop": {
+    "src": "/assets/backgrounds/hero-backdrop.png",
+    "width": 1145,
+    "height": 1373,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abba89a11dcd212af67f2e3_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2006_01_05%20PM.png",
+    "placeholder": false
+  },
+  "backgrounds/hero-backdrop-500": {
+    "src": "/assets/backgrounds/hero-backdrop-500.png",
+    "width": 500,
+    "height": 600,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abba89a11dcd212af67f2e3_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2006_01_05%20PM-p-500.png",
+    "placeholder": false
+  },
+  "backgrounds/hero-backdrop-800": {
+    "src": "/assets/backgrounds/hero-backdrop-800.png",
+    "width": 800,
+    "height": 959,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abba89a11dcd212af67f2e3_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2006_01_05%20PM-p-800.png",
+    "placeholder": false
+  },
+  "backgrounds/hero-backdrop-1080": {
+    "src": "/assets/backgrounds/hero-backdrop-1080.png",
+    "width": 1080,
+    "height": 1295,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abba89a11dcd212af67f2e3_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2006_01_05%20PM-p-1080.png",
+    "placeholder": false
+  },
+  "hero/hand-and-phone": {
+    "src": "/assets/hero/hand-and-phone.png",
+    "width": 1086,
+    "height": 1448,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b065b10c86148c7b78089fc_ee6ec8f2-41e9-479a-a70b-f542422ba52e.png",
+    "placeholder": false
+  },
+  "hero/hand-and-phone-500": {
+    "src": "/assets/hero/hand-and-phone-500.png",
+    "width": 500,
+    "height": 667,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b065b10c86148c7b78089fc_ee6ec8f2-41e9-479a-a70b-f542422ba52e-p-500.png",
+    "placeholder": false
+  },
+  "hero/hand-and-phone-800": {
+    "src": "/assets/hero/hand-and-phone-800.png",
+    "width": 800,
+    "height": 1067,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b065b10c86148c7b78089fc_ee6ec8f2-41e9-479a-a70b-f542422ba52e-p-800.png",
+    "placeholder": false
+  },
+  "hero/hand-and-phone-1080": {
+    "src": "/assets/hero/hand-and-phone-1080.png",
+    "width": 1080,
+    "height": 1440,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b065b10c86148c7b78089fc_ee6ec8f2-41e9-479a-a70b-f542422ba52e-p-1080.png",
+    "placeholder": false
+  },
+  "hero/left-decoration": {
+    "src": "/assets/hero/left-decoration.png",
+    "width": 1498,
+    "height": 1727,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47e_Frame%202147207726.png",
+    "placeholder": false
+  },
+  "hero/left-decoration-2-500": {
+    "src": "/assets/hero/left-decoration-2-500.png",
+    "width": 500,
+    "height": 576,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47e_f0c02fbb0d41c281e55ea1e98039020f_Frame%25202147207726-p-500.png",
+    "placeholder": false
+  },
+  "hero/left-decoration-2-800": {
+    "src": "/assets/hero/left-decoration-2-800.png",
+    "width": 800,
+    "height": 922,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47e_f0c02fbb0d41c281e55ea1e98039020f_Frame%25202147207726-p-800.png",
+    "placeholder": false
+  },
+  "hero/left-decoration-2-1080": {
+    "src": "/assets/hero/left-decoration-2-1080.png",
+    "width": 1080,
+    "height": 1245,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47e_f0c02fbb0d41c281e55ea1e98039020f_Frame%25202147207726-p-1080.png",
+    "placeholder": false
+  },
+  "hero/right-decoration": {
+    "src": "/assets/hero/right-decoration.png",
+    "width": 1498,
+    "height": 1727,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47f_Union%20(1).png",
+    "placeholder": false
+  },
+  "hero/right-decoration-2-500": {
+    "src": "/assets/hero/right-decoration-2-500.png",
+    "width": 500,
+    "height": 576,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47f_Union%2520(1)-p-500.png",
+    "placeholder": false
+  },
+  "hero/right-decoration-2-800": {
+    "src": "/assets/hero/right-decoration-2-800.png",
+    "width": 800,
+    "height": 922,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47f_Union%2520(1)-p-800.png",
+    "placeholder": false
+  },
+  "hero/right-decoration-2-1080": {
+    "src": "/assets/hero/right-decoration-2-1080.png",
+    "width": 1080,
+    "height": 1245,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a47f_Union%2520(1)-p-1080.png",
+    "placeholder": false
+  },
+  "icons/service-icon": {
+    "src": "/assets/icons/service-icon-original.svg",
+    "width": 100,
+    "height": 100,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abce5c64180988a3a32ae30_gemini-svg.svg",
+    "placeholder": false
+  },
+  "icons/service-icon-2": {
+    "src": "/assets/icons/service-icon-2-original.svg",
+    "width": 100,
+    "height": 100,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abce5f2015cbbf15e2ee973_gemini-svg%20(1).svg",
+    "placeholder": false
+  },
+  "icons/service-icon-3": {
+    "src": "/assets/icons/service-icon-3-original.svg",
+    "width": 100,
+    "height": 100,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abce5f9311f4824836abd2b_gemini-svg%20(2).svg",
+    "placeholder": false
+  },
+  "icons/service-icon-4": {
+    "src": "/assets/icons/service-icon-4-original.svg",
+    "width": 100,
+    "height": 100,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abce60d5eec0f9123b63c11_gemini-svg%20(3).svg",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo": {
+    "src": "/assets/why-nirapod/care-photo.avif",
+    "width": 712,
+    "height": 1003,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5dbd0551d1d042994c184_photo-1615821608710-cc65318135f2.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-500": {
+    "src": "/assets/why-nirapod/care-photo-500.avif",
+    "width": 500,
+    "height": 704,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5dbd0551d1d042994c184_photo-1615821608710-cc65318135f2-p-500.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-2": {
+    "src": "/assets/why-nirapod/care-photo-2.avif",
+    "width": 1170,
+    "height": 780,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5d4da4fdef7bc6e46e451_photo-1584515933487-779824d29309.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-2-500": {
+    "src": "/assets/why-nirapod/care-photo-2-500.avif",
+    "width": 500,
+    "height": 333,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5d4da4fdef7bc6e46e451_photo-1584515933487-779824d29309-p-500.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-2-800": {
+    "src": "/assets/why-nirapod/care-photo-2-800.avif",
+    "width": 800,
+    "height": 533,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5d4da4fdef7bc6e46e451_photo-1584515933487-779824d29309-p-800.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-2-1080": {
+    "src": "/assets/why-nirapod/care-photo-2-1080.avif",
+    "width": 1080,
+    "height": 720,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5d4da4fdef7bc6e46e451_photo-1584515933487-779824d29309-p-1080.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-3": {
+    "src": "/assets/why-nirapod/care-photo-3.avif",
+    "width": 687,
+    "height": 1031,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5d807eebb673782e1efd8_435341188d316d4be0bc5425fb5e4746_mauro-lima-KsFxqyZCJDA-unsplash.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-3-500": {
+    "src": "/assets/why-nirapod/care-photo-3-500.avif",
+    "width": 500,
+    "height": 750,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac5d807eebb673782e1efd8_435341188d316d4be0bc5425fb5e4746_mauro-lima-KsFxqyZCJDA-unsplash-p-500.avif",
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-4": {
+    "src": "/assets/why-nirapod/care-photo-4.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-4-500": {
+    "src": "/assets/why-nirapod/care-photo-4.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-4-800": {
+    "src": "/assets/why-nirapod/care-photo-4.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-4-1080": {
+    "src": "/assets/why-nirapod/care-photo-4.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-5": {
+    "src": "/assets/why-nirapod/care-photo-5.webp",
+    "width": 2047,
+    "height": 1366,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-5-500": {
+    "src": "/assets/why-nirapod/care-photo-5.webp",
+    "width": 2047,
+    "height": 1366,
+    "placeholder": false
+  },
+  "care-journey/01-home": {
+    "src": "/assets/ecosystem/nirapod-uniform-01-home.png",
+    "width": 887,
+    "height": 1774,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a870ce4d52ed936cbe2c_nirapod-uniform-01-home.png"
+  },
+  "care-journey/01-home-500": {
+    "src": "/assets/care-journey/01-home-500.png",
+    "width": 500,
+    "height": 1000,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a870ce4d52ed936cbe2c_nirapod-uniform-01-home-p-500.png"
+  },
+  "care-journey/01-home-800": {
+    "src": "/assets/care-journey/01-home-800.png",
+    "width": 800,
+    "height": 1600,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a870ce4d52ed936cbe2c_nirapod-uniform-01-home-p-800.png"
+  },
+  "care-journey/02-select-service": {
+    "src": "/assets/care-journey/02-select-service.png",
+    "width": 887,
+    "height": 1774,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a870c50581e37d5df80a_nirapod-uniform-02-select-service.png"
+  },
+  "care-journey/02-select-service-500": {
+    "src": "/assets/care-journey/02-select-service-500.png",
+    "width": 500,
+    "height": 1000,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a870c50581e37d5df80a_nirapod-uniform-02-select-service-p-500.png"
+  },
+  "care-journey/02-select-service-800": {
+    "src": "/assets/care-journey/02-select-service-800.png",
+    "width": 800,
+    "height": 1600,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a870c50581e37d5df80a_nirapod-uniform-02-select-service-p-800.png"
+  },
+  "care-journey/03-select-caregiver": {
+    "src": "/assets/care-journey/03-select-caregiver.png",
+    "width": 887,
+    "height": 1774,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a86ff1fbb517f29937cc_nirapod-uniform-03-select-caregiver.png"
+  },
+  "care-journey/03-select-caregiver-500": {
+    "src": "/assets/care-journey/03-select-caregiver-500.png",
+    "width": 500,
+    "height": 1000,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a86ff1fbb517f29937cc_nirapod-uniform-03-select-caregiver-p-500.png"
+  },
+  "care-journey/03-select-caregiver-800": {
+    "src": "/assets/care-journey/03-select-caregiver-800.png",
+    "width": 800,
+    "height": 1600,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a86ff1fbb517f29937cc_nirapod-uniform-03-select-caregiver-p-800.png"
+  },
+  "care-journey/04-booking-preview": {
+    "src": "/assets/care-journey/04-booking-preview.png",
+    "width": 887,
+    "height": 1774,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a86f9594612239316684_nirapod-uniform-04-booking-preview.png"
+  },
+  "care-journey/04-booking-preview-500": {
+    "src": "/assets/care-journey/04-booking-preview-500.png",
+    "width": 500,
+    "height": 1000,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a86f9594612239316684_nirapod-uniform-04-booking-preview-p-500.png"
+  },
+  "care-journey/04-booking-preview-800": {
+    "src": "/assets/care-journey/04-booking-preview-800.png",
+    "width": 800,
+    "height": 1600,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6b06a86f9594612239316684_nirapod-uniform-04-booking-preview-p-800.png"
+  },
+  "backgrounds/download-decoration": {
+    "src": "/assets/download-app/decoration.png",
+    "width": 1126,
+    "height": 1080,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4bd_Left%20Side.png",
+    "placeholder": false
+  },
+  "backgrounds/download-decoration-2-500": {
+    "src": "/assets/download-app/decoration-2-500.png",
+    "width": 500,
+    "height": 480,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4bd_Left%2520Side-p-500.png",
+    "placeholder": false
+  },
+  "backgrounds/download-decoration-2-800": {
+    "src": "/assets/download-app/decoration-2-800.png",
+    "width": 800,
+    "height": 767,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4bd_Left%2520Side-p-800.png",
+    "placeholder": false
+  },
+  "backgrounds/download-decoration-2-1080": {
+    "src": "/assets/download-app/decoration-2-1080.png",
+    "width": 1080,
+    "height": 1036,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4bd_Left%2520Side-p-1080.png",
+    "placeholder": false
+  },
+  "ecosystem/download-app-phone": {
+    "src": "/assets/download-app/phone.png",
+    "width": 1448,
+    "height": 1086,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abbe12ee006291c8273d156_fa2a070a8bed841a6130d771955cf5fb_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2010_02_20%20PM.png",
+    "placeholder": false
+  },
+  "ecosystem/download-app-phone-500": {
+    "src": "/assets/download-app/phone-500.png",
+    "width": 500,
+    "height": 375,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abbe12ee006291c8273d156_fa2a070a8bed841a6130d771955cf5fb_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2010_02_20%20PM-p-500.png",
+    "placeholder": false
+  },
+  "ecosystem/download-app-phone-800": {
+    "src": "/assets/download-app/phone-800.png",
+    "width": 800,
+    "height": 600,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abbe12ee006291c8273d156_fa2a070a8bed841a6130d771955cf5fb_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2010_02_20%20PM-p-800.png",
+    "placeholder": false
+  },
+  "ecosystem/download-app-phone-1080": {
+    "src": "/assets/download-app/phone-1080.png",
+    "width": 1080,
+    "height": 810,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abbe12ee006291c8273d156_fa2a070a8bed841a6130d771955cf5fb_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2010_02_20%20PM-p-1080.png",
+    "placeholder": false
+  },
+  "backgrounds/download-right-decoration": {
+    "src": "/assets/download-app/right-decoration.svg",
+    "width": 292,
+    "height": 291,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4bf_Abstract%20Bg%20(1).svg",
+    "placeholder": false
+  },
+  "icons/contact-icon": {
+    "src": "/assets/icons/contact-icon-original.svg",
+    "width": 40,
+    "height": 40,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a474_Icon.svg",
+    "placeholder": false
+  },
+  "icons/contact-icon-2": {
+    "src": "/assets/icons/contact-icon-2-original.svg",
+    "width": 40,
+    "height": 40,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a473_Icon%20(1).svg",
+    "placeholder": false
+  },
+  "services/service-card-background": {
+    "placeholder": false,
+    "src": "/assets/services/service-card-background.png",
+    "width": 576,
+    "height": 594,
+    "original": "https://s3.amazonaws.com/webflow-prod-assets/6abb971cd3a5d9bb8642a408/6ac51e8fa1f59aea56fc25a4_photo_2026-10-06_20-07-32%20(2).jpg"
+  },
+  "backgrounds/section-texture": {
+    "src": "/assets/backgrounds/section-texture.svg",
+    "width": 512,
+    "height": 512,
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a486_Image.png"
+  },
+  "brand/favicon": {
+    "src": "/assets/brand/favicon.png",
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4d2_Dark.png",
+    "width": 32,
+    "height": 32,
+    "placeholder": false
+  },
+  "brand/apple-touch-icon": {
+    "src": "/assets/brand/apple-touch-icon.png",
+    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abb971dd3a5d9bb8642a4d3_Apple_icon%20(3).png",
+    "width": 256,
+    "height": 256,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-6": {
+    "src": "/assets/why-nirapod/care-photo-6.webp",
+    "width": 1199,
+    "height": 1312,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-7": {
+    "src": "/assets/why-nirapod/care-photo-7.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-8": {
+    "src": "/assets/why-nirapod/care-photo-8.webp",
+    "width": 1254,
+    "height": 1254,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-9": {
+    "src": "/assets/why-nirapod/care-photo-9.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-10": {
+    "src": "/assets/why-nirapod/care-photo-10.webp",
+    "width": 1024,
+    "height": 1536,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-11": {
+    "src": "/assets/why-nirapod/care-photo-11.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-12": {
+    "src": "/assets/why-nirapod/care-photo-12.webp",
+    "width": 1536,
+    "height": 1024,
+    "placeholder": false
+  },
+  "why-nirapod/care-photo-13": {
+    "src": "/assets/why-nirapod/care-photo-13.webp",
+    "width": 1024,
+    "height": 1536,
+    "placeholder": false
+  }
+}

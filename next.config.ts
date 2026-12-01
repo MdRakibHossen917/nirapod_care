@@ -1,5 +1,7 @@
 import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
-  outputFileTracingIncludes: { '/': ['./snapshot/index.html'] },
+  async redirects() {
+    return [{ source: '/migration-preview', destination: '/', permanent: true }];
+  },
 };
 export default nextConfig;
