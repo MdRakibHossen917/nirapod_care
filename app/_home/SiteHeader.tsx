@@ -45,7 +45,12 @@ export function SiteHeader() {
     </ul>
     </div>
     <div className={"header-buttons-wrap"}>
-    <a href={"#download-app"} className={"button-text-light nirapod-header-download"}>{"Download Now"}</a>
+    <a href={"#download-app"} className={"button-text-light nirapod-header-download"}>
+      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+      </svg>
+      {"Download Now"}
+    </a>
     </div>
     <button type="button" className="hamburger-menu-mobile" aria-label="Menu" aria-expanded="false" aria-controls="preview-mobile-menu">
     <div className={"hamburger-line-top"}>

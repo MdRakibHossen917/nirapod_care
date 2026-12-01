@@ -1,7 +1,7 @@
 export function FrequentlyAskedQuestions() {
   return (
     <section id={"FAQs"} className={"faq section-padding"}>
-    <div className={"w-embed w-script"}>
+    <div className={"w-embed w-script container"}>
     <div className={"np-faq-shell"}>
     <div className={"np-faq-head"}>
     <p className={"np-faq-eyebrow"}>{"HAVE QUESTIONS?"}</p>
