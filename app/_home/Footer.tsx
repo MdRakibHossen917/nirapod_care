@@ -31,7 +31,7 @@ export function Footer() {
       aria-label="Site footer"
       className="footer relative m-0 w-full overflow-hidden bg-[#E9FAF5] p-0"
     >
-      <div className="relative z-20 mx-auto box-border w-full px-[var(--content-gutter)] pt-[32px] pb-[14px] sm:pt-[38px] sm:pb-[16px] lg:px-[clamp(32px,6.75vw,130px)] lg:pt-[42px] lg:pb-[18px]">
+      <div className="relative z-20 mx-auto box-border w-full px-[var(--content-gutter)] pt-[32px] pb-[3px] sm:pt-[38px] lg:px-[clamp(32px,6.75vw,130px)] lg:pt-[42px]">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-8 lg:grid-cols-[1.35fr_1fr_1fr_0.9fr] lg:gap-10">
           {/* Brand section */}
           <div className="flex flex-col items-start space-y-3.5">
@@ -49,7 +49,7 @@ export function Footer() {
                 className="h-auto w-32 object-contain"
               />
             </a>
-            <p className="max-w-[300px] text-[14.5px] leading-relaxed text-[#355B57]">
+            <p className="max-w-[300px] text-[14.5px] font-normal leading-relaxed text-[#355B57]">
               Helping families arrange trusted care for their loved ones in Bangladesh, wherever life takes them.
             </p>
             <a
@@ -72,7 +72,7 @@ export function Footer() {
                   <li key={link.label}>
                     <a
                       href={link.href}
-                      className="relative inline-flex items-center text-[15px] text-[#355B57] transition-colors duration-200 hover:text-[#008F82] focus-visible:rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
+                      className="relative inline-flex items-center text-[15px] font-normal text-[#355B57] transition-colors duration-200 hover:text-[#008F82] focus-visible:rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
                     >
                       <span>{link.label}</span>
                       {link.pulse && (
@@ -103,8 +103,8 @@ export function Footer() {
         <hr className="mt-[24px] mb-[16px] border-0 border-t border-[#006D64]/15 md:mt-[28px] md:mb-[18px]" />
 
         {/* Footer bottom */}
-        <div className="flex flex-col items-center justify-between gap-3.5 text-[13.5px] text-[#426761] sm:flex-row">
-          <p className="text-center sm:text-left">
+        <div className="flex w-full flex-row items-center justify-between gap-3 text-[13.5px] font-normal text-[#426761]">
+          <p className="min-w-0 text-left font-normal">
             &copy; {year} Nirapod. All rights reserved.
           </p>
 
@@ -112,7 +112,7 @@ export function Footer() {
             type="button"
             data-np-scroll-top="true"
             aria-label="Back to top"
-            className="group inline-flex shrink-0 cursor-pointer items-center gap-2.5 whitespace-nowrap rounded-full border-0 bg-transparent p-0.5 text-[13.5px] font-medium text-[#006D64] transition-colors duration-200 hover:text-[#008F82] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
+            className="group inline-flex shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap rounded-full border-0 bg-transparent p-0.5 text-[13.5px] font-semibold text-[#006D64] transition-colors duration-200 hover:text-[#008F82] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
           >
             <span>Back to top</span>
             <span

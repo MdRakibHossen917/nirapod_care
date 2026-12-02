@@ -1,6 +1,7 @@
 ﻿@layer base {
-  :root { color: #6e717b; background: #fff; font: 400 18px/1.3 "Hanken Grotesk", sans-serif; }
+  :root { color: #6e717b; background: #fff; font: 400 18px/1.3 var(--font-public-sans), sans-serif; }
   *, *::before, *::after { box-sizing: border-box; }
+  body { font-family: var(--font-public-sans), sans-serif; }
   body, h1, h2, h3, h4, h5, p, ul { margin: 0; }
   ul { list-style: none; padding: 0; }
   img { max-width: 100%; height: auto; vertical-align: middle; }
@@ -18,8 +19,8 @@
   margin-inline: auto;
 }
 .main-header-1, .hero, .feature, .why-us, .apps, .faq { padding-inline: var(--content-gutter); }
-.section-title { color: #142b32; font-size: 56px; line-height: 1.3; letter-spacing: -.025em; }
-.tag-text { color: inherit; font-size: 14px; font-weight: 700; letter-spacing: .04em; }
+.section-title { color: #142b32; font-size: 56px; font-weight: 700; line-height: 1.3; letter-spacing: -.025em; }
+.tag-text { color: inherit; font-size: 14px; font-weight: 500; letter-spacing: .04em; }
 .hide { display: none; }
 
 .main-header-1 { position: relative; z-index: 10; }
@@ -29,7 +30,7 @@
 .header-logo .main-logo { width: 85px; max-width: none; height: 63px; margin-left: 3px; }
 .header-menu { flex: 1; }
 .primary-menu { display: flex; justify-content: center; align-items: center; gap: clamp(16px, 3vw, 46px); min-height: 84px; }
-.menu-item-link { display: flex; align-items: center; color: white; min-height: 52px; font-size: 16px; font-weight: 600; }
+.menu-item-link { display: flex; align-items: center; color: white; min-height: 52px; font-size: 16px; font-weight: 500; }
 .header-buttons-wrap { display: flex; align-items: center; }
 @property --nirapod-download-angle {
   syntax: "<angle>";
@@ -51,7 +52,7 @@
   background: #EDF9F6 padding-box;
   color: #075E58;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
   white-space: nowrap;
 }
 

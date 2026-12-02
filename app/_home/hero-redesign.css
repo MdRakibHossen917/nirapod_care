@@ -78,7 +78,7 @@ section.hero {
   padding-inline: 2px;
   color: #064947 !important;
   font-size: clamp(15px, 1.08vw, 17.5px);
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.25;
   text-decoration: none !important;
   transition: color 0.2s ease, opacity 0.2s ease;
@@ -428,7 +428,7 @@ section.hero > .container {
 .hero .hero-review-score {
   color: #064947 !important;
   font-size: 21px;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.2;
 }
 
