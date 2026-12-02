@@ -367,7 +367,10 @@ section#download-app.apps .apps-content-wrapper{padding-top:72px!important;paddi
 }
 @media(max-width:767px){
 section.hero,section#Feature,section#why-nirapod,section#nirapod-app,section#FAQs,section#family-stories,section#Contact{padding-top:56px!important;padding-bottom:56px!important}
-section#download-app.apps .apps-content-wrapper{padding-top:56px!important;padding-bottom:56px!important}
+section#download-app.apps{padding-bottom:0!important}
+section#download-app.apps .apps-content-wrapper{padding-top:56px!important;padding-bottom:0!important}
+section#download-app.apps .apps-content-left,section#download-app.apps .apps-content-bg-shape{margin-bottom:0!important;padding-bottom:0!important}
+section#download-app.apps .apps-absolute-image-block{display:block!important;bottom:0!important;margin-bottom:0!important}
 }
 
 #download-app .apps-content-right{gap:20px}
