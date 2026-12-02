@@ -7,24 +7,16 @@ export function SiteHeader() {
     <div className={"w-layout-blockcontainer header-container w-container"}>
     <div className={"header-logo"}>
     <a href="#home" aria-label="Nirapod Care home" aria-current={"page"} className={"link-logo w-inline-block w--current"}>
-    <AssetImage asset="logo/nirapod-logo" loading={"lazy"} sizes={"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"} alt={""} className={"main-logo"} variants={[["logo/nirapod-logo-500","500w"],["logo/nirapod-logo-800","800w"],["logo/nirapod-logo-1080","1080w"],["logo/nirapod-logo","1280w"]]} />
+    <AssetImage asset="logo/nirapod-logo" loading={"eager"} alt={"Nirapodcare"} className={"main-logo"} />
     </a>
     </div>
     <div className={"header-menu"}>
     <ul role={"list"} className={"primary-menu"}>
     <li className={"primary-menu-item"}>
-    <a href="#home" aria-current={"page"} className={"menu-item-link w-inline-block w--current"}>
-    <div className={"text-block"}>{"Home"}</div>
-    <div style={{"WebkitTransform":"translate3d(0, 0, 0) scale3d(0, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0, 0) scale3d(0, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0, 0) scale3d(0, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}} className={"menu-divider-lv1"}>
-    </div>
-    </a>
+    <a href="#home" aria-current={"page"} className={"menu-item-link w-inline-block w--current np-menu-selected"}>{"Home"}</a>
     </li>
     <li className={"primary-menu-item"}>
-    <a href={"#why-nirapod"} className={"menu-item-link w-inline-block"}>
-    <div className={"text-block-2"}>{"About"}</div>
-    <div style={{"WebkitTransform":"translate3d(0, 0, 0) scale3d(0, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0, 0) scale3d(0, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0, 0) scale3d(0, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}} className={"menu-divider-lv1"}>
-    </div>
-    </a>
+    <a href={"#why-nirapod"} className={"menu-item-link w-inline-block"}>{"About"}</a>
     </li>
     <li className={"primary-menu-item"}>
     <a href={"#Feature"} className={"menu-item-link w-inline-block"}>{"Services"}</a>
@@ -58,7 +50,7 @@ export function SiteHeader() {
     <div className={"header-mobile-branding"}>
     <div className={"header-logo"}>
     <a href="#home" aria-label="Nirapod Care home" aria-current={"page"} className={"link-logo w-inline-block w--current"}>
-    <AssetImage asset="logo/nirapod-logo" loading={"lazy"} sizes={"(max-width: 1280px) 100vw, 1280px"} alt={""} className={"main-logo"} variants={[["logo/nirapod-logo-500","500w"],["logo/nirapod-logo-800","800w"],["logo/nirapod-logo-1080","1080w"],["logo/nirapod-logo","1280w"]]} />
+    <AssetImage asset="logo/nirapod-logo" loading={"lazy"} alt={"Nirapodcare"} className={"main-logo"} />
     </a>
     </div>
     </div>

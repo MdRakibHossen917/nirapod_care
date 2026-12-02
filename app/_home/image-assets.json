@@ -1,9 +1,8 @@
 {
   "logo/nirapod-logo": {
-    "src": "/assets/brand/nirapod-logo.jpg",
-    "width": 1280,
-    "height": 953,
-    "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6ac649bfb67b530c6662867f_photo_2026-10-07_19-27-59.jpg",
+    "src": "/assets/brand/nirapodcare-logo.png",
+    "width": 890,
+    "height": 480,
     "placeholder": false
   },
   "logo/nirapod-logo-500": {
@@ -72,6 +71,12 @@
     "width": 1080,
     "height": 1295,
     "original": "https://cdn.prod.website-files.com/6abb971cd3a5d9bb8642a408/6abba89a11dcd212af67f2e3_ChatGPT%20Image%20Sep%2029%2C%202026%2C%2006_01_05%20PM-p-1080.png",
+    "placeholder": false
+  },
+  "hero/hero-hand-phone": {
+    "src": "/assets/hero/hero-hand-phone.png",
+    "width": 745,
+    "height": 1024,
     "placeholder": false
   },
   "hero/hand-and-phone": {

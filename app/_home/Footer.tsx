@@ -9,7 +9,7 @@ export function Footer() {
     <div className={"footer-description-social"}>
     <div className={"footer-logo-description"}>
     <a href="#home" aria-label="Nirapod Care home" aria-current={"page"} className={"footer-logo-link w-inline-block w--current"}>
-    <AssetImage asset="logo/nirapod-logo" sizes={"(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"} alt={"Image"} loading={"lazy"} className={"footer-logo"} variants={[["logo/nirapod-logo-500","500w"],["logo/nirapod-logo-800","800w"],["logo/nirapod-logo-1080","1080w"],["logo/nirapod-logo","1280w"]]} />
+    <AssetImage asset="logo/nirapod-logo" alt={"Nirapodcare"} loading={"lazy"} className={"footer-logo"} />
     </a>
     <p className={"footer-description"}>{"Helping families arrange care for their loved ones in Bangladesh, wherever life takes them."}</p>
     </div>
