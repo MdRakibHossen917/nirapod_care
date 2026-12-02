@@ -114,7 +114,7 @@ export function Footer() {
             aria-label="Back to top"
             className="group inline-flex shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap rounded-full border-0 bg-transparent p-0.5 text-[13.5px] font-semibold text-[#006D64] transition-colors duration-200 hover:text-[#008F82] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
           >
-            <span>Back to top</span>
+            <span className="hidden md:inline">Back to top</span>
             <span
               aria-hidden="true"
               className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#006D64] text-white shadow-[0_6px_14px_rgba(0,109,100,0.22)] transition-all duration-200 group-hover:-translate-y-0.5 group-hover:bg-[#008F82]"
