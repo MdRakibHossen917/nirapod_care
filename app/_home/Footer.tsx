@@ -1,162 +1,138 @@
-const EXPLORE_LINKS = [
-  { href: '#Feature', label: 'Our Services' },
-  { href: '#why-nirapod', label: 'Why Nirapod' },
-  { href: '#care-process', label: 'Care Process' },
-  { href: '#nirapod-app', label: 'The Nirapod App' },
-] as const;
+"use client";
+import React from "react";
+import { MapPin, ArrowUp, Download } from "lucide-react";
+import { FooterBackgroundGradient, TextHoverEffect } from "@/components/ui/hover-footer";
 
-const HELPFUL_LINKS = [
-  { href: '#FAQs', label: 'FAQs' },
-  { href: '#family-stories', label: 'Family Stories' },
-  { href: '#download-app', label: 'Download App' },
-] as const;
+const FOOTER_LINK_SECTIONS = [
+  {
+    title: "Explore Nirapod",
+    links: [
+      { label: "Our Services", href: "#Feature", pulse: false },
+      { label: "Why Nirapod", href: "#why-nirapod", pulse: false },
+      { label: "Care Process", href: "#care-process", pulse: false },
+      { label: "The Nirapod App", href: "#nirapod-app", pulse: false },
+    ],
+  },
+  {
+    title: "Helpful Links",
+    links: [
+      { label: "FAQs", href: "#FAQs", pulse: false },
+      { label: "Family Stories", href: "#family-stories", pulse: false },
+      { label: "Download App", href: "#download-app", pulse: true },
+    ],
+  },
+];
 
 export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="footer np-footer" aria-label="Site footer">
-      <div className="np-footer-artwork" aria-hidden="true">
-        <svg
-          className="np-footer-wave np-footer-wave-tl"
-          viewBox="0 0 360 180"
-          fill="none"
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M0 0H280C220 74 130 132 0 156V0Z"
-            fill="#A0E3D5"
-            fillOpacity="0.34"
-          />
-        </svg>
-        <svg
-          className="np-footer-wave np-footer-wave-br"
-          viewBox="0 0 820 320"
-          fill="none"
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M820 320H76C235 212 435 190 618 128C705 98 772 52 820 0V320Z"
-            fill="#A0E3D5"
-            fillOpacity="0.32"
-          />
-        </svg>
-      </div>
-
-      <div className="w-layout-blockcontainer container w-container np-footer-container">
-        <div className="np-footer-grid">
-          <div className="np-footer-brand">
-            <a href="#home" className="np-footer-logo-link" aria-label="Nirapodcare Home">
+    <footer
+      aria-label="Site footer"
+      className="footer relative m-0 w-full overflow-hidden bg-[#E9FAF5] p-0"
+    >
+      <div className="relative z-20 mx-auto box-border w-full px-[var(--content-gutter)] pt-[32px] pb-[14px] sm:pt-[38px] sm:pb-[16px] lg:px-[clamp(32px,6.75vw,130px)] lg:pt-[42px] lg:pb-[18px]">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-8 lg:grid-cols-[1.35fr_1fr_1fr_0.9fr] lg:gap-10">
+          {/* Brand section */}
+          <div className="flex flex-col items-start space-y-3.5">
+            <a
+              href="#home"
+              aria-label="Nirapodcare Home"
+              className="inline-block rounded-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
+            >
               <img
                 src="/assets/brand/nirapodcare-logo.png"
                 loading="lazy"
                 width={890}
                 height={480}
                 alt="Nirapodcare"
-                className="np-footer-logo"
+                className="h-auto w-32 object-contain"
               />
             </a>
-            <p className="np-footer-description">
-              Helping families arrange care for their loved ones in Bangladesh, wherever life takes them.
+            <p className="max-w-[300px] text-[14.5px] leading-relaxed text-[#355B57]">
+              Helping families arrange trusted care for their loved ones in Bangladesh, wherever life takes them.
             </p>
-            <a href="#download-app" className="np-footer-cta">
-              <svg
-                className="np-footer-cta-icon"
-                viewBox="0 0 20 20"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M10 3.5V12.25M10 12.25L6.5 8.75M10 12.25L13.5 8.75"
-                  stroke="currentColor"
-                  strokeWidth="1.9"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M3.75 13.75V15C3.75 15.6904 4.30964 16.25 5 16.25H15C15.6904 16.25 16.25 15.6904 16.25 15V13.75"
-                  stroke="currentColor"
-                  strokeWidth="1.9"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
+            <a
+              href="#download-app"
+              className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#008679] to-[#00665E] px-5 text-[14px] font-semibold text-white shadow-[0_8px_20px_rgba(0,102,94,0.2)] transition-all duration-200 hover:-translate-y-0.5 hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
+            >
+              <Download size={16} aria-hidden="true" />
               <span>Download App</span>
             </a>
           </div>
 
-          <nav className="np-footer-col np-footer-nav-explore" aria-label="Explore Nirapod">
-            <h2 className="np-footer-heading">Explore Nirapod</h2>
-            <ul className="np-footer-list">
-              {EXPLORE_LINKS.map((item) => (
-                <li key={item.href}>
-                  <a href={item.href} className="np-footer-link">
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          {/* Footer link sections */}
+          {FOOTER_LINK_SECTIONS.map((section) => (
+            <nav key={section.title} aria-label={section.title}>
+              <h2 className="mb-4 text-[17px] font-semibold tracking-[-0.01em] text-[#07534F]">
+                {section.title}
+              </h2>
+              <ul className="space-y-2.5">
+                {section.links.map((link) => (
+                  <li key={link.label}>
+                    <a
+                      href={link.href}
+                      className="relative inline-flex items-center text-[15px] text-[#355B57] transition-colors duration-200 hover:text-[#008F82] focus-visible:rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
+                    >
+                      <span>{link.label}</span>
+                      {link.pulse && (
+                        <span
+                          aria-hidden="true"
+                          className="ml-2 inline-block h-2 w-2 rounded-full bg-[#008F82] animate-pulse"
+                        />
+                      )}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
 
-          <nav className="np-footer-col np-footer-nav-helpful" aria-label="Helpful Links">
-            <h2 className="np-footer-heading">Helpful Links</h2>
-            <ul className="np-footer-list">
-              {HELPFUL_LINKS.map((item) => (
-                <li key={item.href}>
-                  <a href={item.href} className="np-footer-link">
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <div className="np-footer-col np-footer-location-col">
-            <h2 className="np-footer-heading">Location</h2>
-            <div className="np-footer-location">
-              <svg
-                className="np-footer-location-icon"
-                viewBox="0 0 20 20"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M10 17.5C13.25 14.35 15.5 11.4 15.5 8.5C15.5 5.46243 13.0376 3 10 3C6.96243 3 4.5 5.46243 4.5 8.5C4.5 11.4 6.75 14.35 10 17.5Z"
-                  stroke="currentColor"
-                  strokeWidth="1.75"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <circle cx="10" cy="8.5" r="2" stroke="currentColor" strokeWidth="1.75" />
-              </svg>
+          {/* Location section */}
+          <div>
+            <h2 className="mb-4 text-[17px] font-semibold tracking-[-0.01em] text-[#07534F]">
+              Location
+            </h2>
+            <div className="flex items-center gap-2.5 text-[15px] text-[#355B57]">
+              <MapPin size={18} className="shrink-0 text-[#006D64]" aria-hidden="true" />
               <span>Bangladesh</span>
             </div>
           </div>
         </div>
 
-        <div className="np-footer-bottom">
-          <p className="np-footer-copyright">© {year} Nirapod. All rights reserved.</p>
+        <hr className="mt-[24px] mb-[16px] border-0 border-t border-[#006D64]/15 md:mt-[28px] md:mb-[18px]" />
+
+        {/* Footer bottom */}
+        <div className="flex flex-col items-center justify-between gap-3.5 text-[13.5px] text-[#426761] sm:flex-row">
+          <p className="text-center sm:text-left">
+            &copy; {year} Nirapod. All rights reserved.
+          </p>
+
           <button
             type="button"
-            className="np-footer-back-top"
             data-np-scroll-top="true"
             aria-label="Back to top"
+            className="group inline-flex shrink-0 cursor-pointer items-center gap-2.5 whitespace-nowrap rounded-full border-0 bg-transparent p-0.5 text-[13.5px] font-medium text-[#006D64] transition-colors duration-200 hover:text-[#008F82] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006D64]"
           >
-            <span className="np-footer-back-top-label">Back to top</span>
-            <span className="np-footer-back-top-circle" aria-hidden="true">
-              <svg viewBox="0 0 20 20" fill="none">
-                <path
-                  d="M10 15V5M10 5L5.75 9.25M10 5L14.25 9.25"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
+            <span>Back to top</span>
+            <span
+              aria-hidden="true"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#006D64] text-white shadow-[0_6px_14px_rgba(0,109,100,0.22)] transition-all duration-200 group-hover:-translate-y-0.5 group-hover:bg-[#008F82]"
+            >
+              <ArrowUp size={16} />
             </span>
           </button>
         </div>
+
+        {/* Interactive TextHoverEffect aligned to inner container edges */}
+        <div className="relative z-10 mt-[14px] mb-0 w-full pb-0 md:mt-[18px]">
+          <TextHoverEffect text="NIRAPODCARE" />
+        </div>
       </div>
+
+      <FooterBackgroundGradient />
     </footer>
   );
 }
+
+export default Footer;

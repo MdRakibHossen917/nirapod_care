@@ -1,10 +1,12 @@
-﻿:root { color: #6e717b; background: #fff; font: 400 18px/1.3 "Hanken Grotesk", sans-serif; }
-*, *::before, *::after { box-sizing: border-box; }
-body, h1, h2, h3, h4, h5, p, ul { margin: 0; }
-ul { list-style: none; padding: 0; }
-img { max-width: 100%; height: auto; vertical-align: middle; }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; }
+﻿@layer base {
+  :root { color: #6e717b; background: #fff; font: 400 18px/1.3 "Hanken Grotesk", sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body, h1, h2, h3, h4, h5, p, ul { margin: 0; }
+  ul { list-style: none; padding: 0; }
+  img { max-width: 100%; height: auto; vertical-align: middle; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; }
+}
 /* Shared content edges follow the approved header and hero. */
 :root {
   --content-max-width: 1296px;
@@ -15,7 +17,7 @@ button { font: inherit; }
   max-width: var(--content-max-width);
   margin-inline: auto;
 }
-.main-header-1, .hero, .feature, .why-us, .apps, .footer, .faq { padding-inline: var(--content-gutter); }
+.main-header-1, .hero, .feature, .why-us, .apps, .faq { padding-inline: var(--content-gutter); }
 .section-title { color: #142b32; font-size: 56px; line-height: 1.3; letter-spacing: -.025em; }
 .tag-text { color: inherit; font-size: 14px; font-weight: 700; letter-spacing: .04em; }
 .hide { display: none; }
