@@ -144,28 +144,6 @@ button { font: inherit; }
 .apps-bg-shape-right { position: absolute; width: min(30%, 292px); right: 0; top: 0; pointer-events: none; }
 .apps-bg-shape-right img { width: 100%; }
 
-.footer { color: #fff; }
-.footer-content-wrapper, .footer-logo-description, .footer-manu-list, .footer-manu-list-top, .footer-manu-link-wrap, .footer-contact-link-wrap, .footer-content-bottom { display: flex; flex-direction: column; }
-.footer-content-wrapper { gap: 30px; align-items: center; }
-.footer-content-top { display: flex; justify-content: space-between; width: 100%; }
-.footer-description-social { width: min(100%, 350px); }
-.footer-logo-description { gap: 20px; }
-.footer-logo { width: 132px; height: auto; padding: 0; background: transparent; object-fit: contain; border-radius: 0; filter: brightness(0) invert(1); }
-.footer-manu-wrap { display: grid; width: 64%; grid-template-columns: repeat(3, 1fr); gap: 40px; }
-.footer-manu-list { gap: 20px; }
-.footer-manu-list-top { gap: 16px; align-items: flex-start; }
-.footer-manu-title { font-size: 20px; font-weight: 600; }
-.footer-manu-line-wrap { position: relative; width: 100%; height: 3px; }
-.footer-manu-linear-line { position: relative; width: 32px; height: 3px; border-radius: 3px; background: #9ddccd; z-index: 1; }
-.footer-manu-middle-line { position: absolute; top: 1px; width: 100%; height: 1px; background: #ffffff33; }
-.footer-manu-link-wrap { gap: 14px; }
-.footer-contact-link-wrap { gap: 24px; }
-.footer-contact { display: flex; align-items: center; gap: 12px; }
-.footer-contact-icon { width: 40px; height: 40px; object-fit: contain; }
-.footer-content-bottom { width: 100%; gap: 18px; align-items: center; }
-.footer-divider-line { width: 100%; height: 1px; background: #ffffff38; }
-.footer-description, .footer-bottom-text, .manu-link, .footer-contact-link { color: #e0f2ef; }
-
 @media (max-width: 991px) {
   .header-menu, .header-buttons-wrap { display: none; }
   .header-container { min-height: 72px; }
@@ -179,10 +157,8 @@ button { font: inherit; }
   .why-us-content-left, .why-us-content-right { width: 100%; }
   .why-us-content-right { gap: 24px; }
   .apps-content-wrapper { flex-direction: column; gap: 28px; }
-  .apps-content-right, .apps-content-left, .footer-manu-wrap { width: 100%; }
+  .apps-content-right, .apps-content-left { width: 100%; }
   .apps-content-left { position: relative; }
-  .footer-content-top { flex-direction: column; gap: 60px; }
-  .footer-manu-wrap { gap: 30px; }
 }
 
 @media (max-width: 767px) {
@@ -200,10 +176,6 @@ button { font: inherit; }
   .why-us-icon { width: 56px; height: 56px; }
   .apps-content-right { gap: 24px; }
   .apps-title-description { gap: 16px; max-width: 480px; }
-  .footer-content-top { gap: 40px; }
-  .footer-manu-wrap { display: flex; flex-wrap: wrap; }
-  .footer-manu-list { width: calc(50% - 15px); }
-  .footer-manu-list:last-child { width: 100%; }
 }
 
 @media (max-width: 359px) {
@@ -242,13 +214,6 @@ button { font: inherit; }
   .apps-link-wrap a:is(.app-store, .google-play) { transition: transform .3s; }
   .apps-link-wrap a:is(.app-store, .google-play):hover { transform: translateY(-10px); }
 }
-.footer-content-wrapper { gap: 44px; }
-.footer-description-social { width: min(100%, 296px); }
-.manu-text-wrap { overflow: hidden; height: 1.3em; }
-@media (prefers-reduced-motion: no-preference) {
-  .manu-text-wrap .menu-text { transition: transform .3s ease; }
-}
-.manu-link:hover .menu-text, .manu-link:focus-visible .menu-text { transform: translateY(-100%); }
 
 @media (min-width: 992px) {
   .apps-content-bg-shape { padding-bottom: 20px; }
@@ -261,8 +226,6 @@ button { font: inherit; }
   .why-us-item-wrap { width: 100%; justify-content: center; flex-direction: row; }
   .why-us-item { width: auto; }
   .apps-content-right { gap: 30px; }
-  .footer-content-wrapper { gap: 60px; }
-  .footer-description-social { width: min(100%, 350px); }
 }
 @media (max-width: 767px) {
   .apps-content-bg-shape { max-width: 500px; }
@@ -271,7 +234,6 @@ button { font: inherit; }
   .why-us-item { flex-direction: column; gap: 16px; width: 100%; }
   .apps-content-right { gap: 24px; }
   #download-app .section-description { font-size: 18px; }
-  .footer-content-wrapper { gap: 30px; }
 }
 
 @media (min-width: 768px) and (max-width: 991px) {

@@ -372,6 +372,18 @@ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)
 
   function navigate(event) {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const scrollTopBtn = event.target.closest('[data-np-scroll-top]');
+    if (scrollTopBtn) {
+      event.preventDefault();
+      if (location.hash && location.hash !== '#home') history.pushState(null, '', '#home');
+      syncSelection();
+      if (lenis) {
+        lenis.scrollTo(0, { duration: .65 });
+      } else {
+        window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+      }
+      return;
+    }
     const link = event.target.closest('a[href^="#"]');
     if (!link || link.target || link.hasAttribute('download')) return;
     const target = document.getElementById(link.hash.slice(1));

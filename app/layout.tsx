@@ -4,6 +4,7 @@ import Script from 'next/script';
 import './_home/preview.css';
 import './_home/section-effects.css';
 import './_home/hero-redesign.css';
+import './_home/footer.css';
 
 export const metadata: Metadata = {
   title: 'Nirapod Care',
