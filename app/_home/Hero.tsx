@@ -42,6 +42,35 @@ function HeroDotGrid({ variant }: { variant: 'left' | 'right' }) {
 function HeroBackgroundWaves() {
   return (
     <>
+      <div className="hero-mobile-artwork" aria-hidden="true">
+        <svg
+          className="hero-mobile-artwork-svg"
+          viewBox="0 0 390 420"
+          preserveAspectRatio="none"
+          fill="none"
+        >
+          <defs>
+            <linearGradient id="npMobileBlobGrad" x1="195" y1="70" x2="195" y2="420" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="#A8EBDD" stopOpacity="0.82" />
+              <stop offset="60%" stopColor="#BDEFE3" stopOpacity="0.72" />
+              <stop offset="100%" stopColor="#DDF7EF" stopOpacity="0.95" />
+            </linearGradient>
+            <linearGradient id="npMobileBottomWaveGrad" x1="0" y1="330" x2="390" y2="420" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="#6ED5C4" stopOpacity="0.65" />
+              <stop offset="50%" stopColor="#A8EBDD" stopOpacity="0.78" />
+              <stop offset="100%" stopColor="#BDEFE3" stopOpacity="0.88" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M -20 300 C 12 146 98 62 214 66 C 322 70 394 148 416 286 L 416 420 L -20 420 Z"
+            fill="url(#npMobileBlobGrad)"
+          />
+          <path
+            d="M 0 356 C 88 386 196 382 292 350 C 334 336 368 332 390 342 L 390 420 L 0 420 Z"
+            fill="url(#npMobileBottomWaveGrad)"
+          />
+        </svg>
+      </div>
       <div className="hero-right-wave" aria-hidden="true">
         <svg
           className="hero-right-wave-svg"
@@ -219,6 +248,16 @@ export function Hero() {
 
       {/* Independent full-width phone & hand layer relative to section.hero (unconstrained by .container) */}
       <div className="hero-phone-layer" data-np-source-delay="300">
+        <svg
+          className="hero-mobile-rays"
+          viewBox="0 0 44 40"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path d="M 8 18 L 15 5" stroke="#008D7E" strokeWidth="3.4" strokeLinecap="round" />
+          <path d="M 16 24 L 30 14" stroke="#008D7E" strokeWidth="3.4" strokeLinecap="round" />
+          <path d="M 18 32 L 33 30" stroke="#008D7E" strokeWidth="3.4" strokeLinecap="round" />
+        </svg>
         <AssetImage
           asset="hero/hero-hand-phone"
           className="hero-image-middle"
